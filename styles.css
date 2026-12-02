@@ -126,7 +126,8 @@ button{font:inherit}
 .news-grid{display:grid;grid-template-columns:280px 1fr;gap:80px;align-items:start}
 .news-list{margin:0;padding:0;list-style:none;border-top:1px solid #c8d4dc}
 .news-list li{border-bottom:1px solid #e4eaee}
-.news-list a{display:grid;grid-template-columns:100px 88px 1fr;gap:20px;align-items:center;padding:20px 0;font-size:14px;transition:opacity .2s}
+.news-list a,
+.news-item{display:grid;grid-template-columns:100px 88px 1fr;gap:20px;align-items:center;padding:20px 0;font-size:14px;transition:opacity .2s}
 .news-list a:hover{opacity:.65}
 .news-list time{font:500 13px var(--en);color:#5f7380;letter-spacing:.02em}
 .news-cat{font-size:12px;font-weight:500;color:#0873c9}
@@ -152,6 +153,15 @@ button{font:inherit}
 .footer-bottom{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;padding-top:32px;border-top:1px solid var(--line);font-size:13px;color:#6b8494}
 .footer-bottom p{margin:0;font-weight:500;color:var(--navy)}
 .footer-bottom small{font:500 11px var(--en);letter-spacing:.06em;color:#8a9aa6}
+
+.legal-page{padding:140px 0 96px}
+.legal-page h1{margin:8px 0 12px;font:500 clamp(32px,3.4vw,48px)/1.4 var(--serif)}
+.legal-updated{margin:0 0 40px;font-size:13px;color:#6b8494}
+.legal-body h2{margin:36px 0 12px;font:500 22px/1.5 var(--serif);color:var(--navy)}
+.legal-body p,
+.legal-body li{font-size:15px;line-height:2;color:#385265}
+.legal-body ul{margin:0 0 8px;padding-left:1.2em}
+.legal-body a{color:#0873c9}
 
 @media(max-width:1120px){
   :root{--container:min(100% - 56px,1000px)}
@@ -183,7 +193,8 @@ button{font:inherit}
   .value-grid article{padding:32px 8px}
   .value-grid h3{margin-top:8px;font-size:20px}
   .company-list>div{grid-template-columns:1fr;gap:4px;padding:18px 0}
-  .news-list a{grid-template-columns:1fr;gap:6px;padding:18px 0}
+  .news-list a,
+  .news-item{grid-template-columns:1fr;gap:6px;padding:18px 0}
   .footer-inner{grid-template-columns:1fr;gap:32px}
   .footer-nav{justify-content:flex-start;gap:8px 20px}
   .footer-bottom{flex-direction:column;align-items:flex-start;gap:8px}
